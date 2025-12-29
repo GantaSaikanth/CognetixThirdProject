@@ -1,0 +1,321 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--dark);
+  line-height: 1.6;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+}
+.image-logo {
+  width: auto;
+  height: 50px;
+}
+.navbar-image-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.navbar-title {
+  font-size: 24px;
+  color: #3f36e8;
+  font-family: "Inter", sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  width: 100%;
+  background: white;
+  z-index: 1000;
+  transition: padding 0.3s ease, box-shadow 0.3s ease;
+}
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.links {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  color: black;
+}
+.login-btn {
+  background-color: transparent;
+  border: 2px solid #4f46e5;
+  color: #4f46e5;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-right: 10px;
+}
+.signup-btn {
+  background-color: #4f46e5;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  background-color: #4740ca;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+.signup-btn:hover {
+  transform: scale(1.05);
+  background-color: #4740ca;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+@media screen and (max-width: 768px) {
+  .navbar-links {
+    display: none;
+  }
+}
+
+.hero-section {
+  padding: 100px 20px;
+  background-image: linear-gradient(to right, hsl(220, 90%, 64%), #4f46e5);
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+.hero-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  background-color: transparent;
+  margin: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .hero-section {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .hero-image {
+    margin: 0;
+    width: 100%;
+  }
+  }
+.canva-heading {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+.canva-paragraph {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #e0e7ff;
+  font-family: "Roboto";
+}
+.get-started-btn {
+  background-color: #4f46e5;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-right: 10px;
+  text-decoration: none;
+}
+.get-started-btn:hover {
+  transform: scale(1.05);
+  background-color: hsl(258, 100%, 50%);
+  color: white;
+  transition: background-color 0.3s ease;
+}
+.learn-more-btn {
+  background-color: transparent;
+  border: 2px solid #4f46e5;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  text-decoration: none;
+}
+.learn-more-btn:hover {
+  transform: scale(1.05);
+  background-color: hsl(253, 100%, 50%);
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.features-section {
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.features-heading {
+  font-size: 36px;
+  margin-bottom: 40px;
+  font-family: "Poppins";
+}
+.features-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  box-shadow: 0px 0px 4px 4px;
+  margin: 10px;
+  height: 150px;
+}
+.features-heading {
+  font-size: 28px;
+  margin-bottom: 15px;
+  font-family: "poppins";
+  font-style: bold;
+  color: #111827;
+}
+.feature-paragraph {
+  font-size: 16px;
+  text-align: center;
+  color: #4b5563;
+  font-family: "poppins";
+}
+
+@media screen and (max-width: 768px) {
+  .features-container {
+    flex-direction: column;
+  }
+}
+.benefits-section {
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.benefits-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media screen and (min-width: 768px) {
+  .benefits-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+.why-choose-us-section {
+  background-color: #e0e7ff;
+  box-shadow: 4px 4px 16px 0px;
+  background-size: cover;
+  margin-right: 10px;
+  margin-left: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+.why-choose-us-heading {
+  font-size: 36px;
+  font-family: "Roboto", sans-serif;
+}
+
+.benefit-heading {
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+}
+.benefit-paragraph {
+  font-size: 15px;
+  color: #4b5563;
+  font-family: "poppins";
+  border-bottom: 1px solid #111827;
+}
+
+.benefits-image {
+  width: 100%;
+  height: 150px;
+}
+@media screen and (min-width: 768px) {
+  .benefits-image {
+    width: 100%;
+    height: 300px;
+  }
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 4rem 0;
+}
+
+.testi-logo {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+}
+.testi-card {
+  background-color: #f9fafb;
+  box-shadow: 4px 4px 16px 0px;
+  margin: 10px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+.testimonial-card {
+  margin-left: 10px;
+}
+.section-title {
+  font-family: "Roboto";
+
+}
+.cta-banner {
+  background-image: linear-gradient(to right, #5d58c3, #544dd1, #4740ca, #2118ce );
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+}
+.sign-up-btn {
+  text-decoration: none;
+  color: white;
+  background-color: hsl(205, 100%, 50%);
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.footer-content{
+  background-color: #111827;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.footer-content a {
+  text-decoration: none;
+  color: #4b5563;
+}
